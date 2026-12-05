@@ -1,59 +1,173 @@
+<!--
+  ╔══════════════════════════════════════════════════════════════╗
+  ║  SHANMUKHA GURUDATH PANANGIPALLI — 3D ANIMATED PROFILE       ║
+  ║  All 3D visuals are self-hosted SVGs in /assets (no broken   ║
+  ║  third-party image services). Edit the text freely.          ║
+  ╚══════════════════════════════════════════════════════════════╝
+-->
+
 <div align="center">
 
-<!-- Animated 3D-Gradient Cyber Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:0f172a,65:0078d4,100:00e5ff&height=230&section=header&text=Panangipalli%20Shanmukha%20GuruDath&fontSize=34&fontColor=f8fafc&animation=fadeIn&fontAlignY=35&desc=Associate%20Microsoft%20Student%20Ambassador%20(From%20October%202026)&descAlignY=58&descSize=16" width="100%" alt="Header Banner" />
+<img src="assets/hero.svg" width="100%" alt="Shanmukha GuruDath – Associate Microsoft Learn Student Ambassador" />
 
-<!-- Live Animated Terminal Typing Effect -->
 <a href="https://github.com/SHANMUKHAGURUDATH">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=880&lines=Associate+Microsoft+Student+Ambassador+(From+October+2026);Full-Stack+Developer+%7C+FastAPI+%E2%80%A2+Django+%E2%80%A2+React+%E2%80%A2+SQL+%E2%80%A2+Docker;Frontend+Developer+%7C+HTML5+%E2%80%A2+CSS3+%E2%80%A2+Kotlin+%E2%80%A2+JavaScript;Cybersecurity+Roadmap+Architect+%26+System+Design+Explorer;Automating+Workflows+%E2%80%A2+Writing+Clean+Tested+Code+(pytest+%2B+CI)" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=900&height=50&lines=Associate+Microsoft+Learn+Student+Ambassador;Building+Ideas+Into+Technology;Exploring+AI+%26+Generative+AI;Learning+DSA+%26+Software+Engineering;Empowering+Students+Through+Communities" alt="Typing animation" />
 </a>
 
-<br><br>
+<br/>
 
-<!-- 3D-Styled Credentials & Social Badges -->
-[![Associate Microsoft Student Ambassador](https://img.shields.io/badge/Microsoft_Student_Ambassador-Associate_%7C_From_Oct_2026-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://www.linkedin.com/in/shanmukha-gurudath-panangipalli-939b20364?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
-[![Full-Stack Developer](https://img.shields.io/badge/Full--Stack-FastAPI_%7C_Django_%7C_React-0F172A?style=for-the-badge&logo=fastapi&logoColor=38BDF8)](#)
-[![Cybersecurity](https://img.shields.io/badge/Security-Zero_to_Expert_Roadmap-00C853?style=for-the-badge&logo=hackthebox&logoColor=white)](https://github.com/SHANMUKHAGURUDATH/complete-cyber-security-by-panangipalli-shanmukha-gurudath)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shanmukha-gurudath-panangipalli-939b20364?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
-[![Gmail](https://img.shields.io/badge/Gmail-gurudath2007%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gurudath2007@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=SHANMUKHAGURUDATH&label=VIEWS&color=0284c7&style=for-the-badge)](https://github.com/SHANMUKHAGURUDATH)
+<a href="https://www.linkedin.com/in/panangipalli-shanmukha-gurudath-939b20364/"><img src="https://img.shields.io/badge/Microsoft_Learn-Associate_Student_Ambassador-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Associate Microsoft Learn Student Ambassador" /></a>
+<img src="https://img.shields.io/badge/ANITS-CSE_2nd_Year-FF6F00?style=for-the-badge" alt="ANITS CSE" />
+<img src="https://img.shields.io/badge/CGPA-9.2-00C853?style=for-the-badge" alt="CGPA 9.2" />
+
+<img src="https://komarev.com/ghpvc/?username=SHANMUKHAGURUDATH&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+<a href="https://github.com/SHANMUKHAGURUDATH?tab=followers"><img src="https://img.shields.io/github/followers/SHANMUKHAGURUDATH?style=for-the-badge&logo=github&color=181717" alt="Followers" /></a>
+
+<br/><br/>
+
+<!-- ⭐ SPOTLIGHT: Microsoft Learn Student Ambassador -->
+<img src="assets/ambassador.svg" width="100%" alt="Associate Microsoft Learn Student Ambassador – Microsoft Technologies Circle, ANITS" />
+
+<img src="assets/stats.svg" width="100%" alt="20+ events, 134 attendees, 9.2 CGPA, 96.4% Intermediate" />
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 </div>
 
-<!-- Animated Neon Cyber Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<div align="center"><img src="assets/h-about.svg" width="100%" alt="About Me" /></div>
 
-## ⚡ Engineering Identity & Leadership
+I'm **Shanmukha GuruDath Panangipalli**, a second-year **Computer Science and Engineering** student at **Anil Neerukonda Institute of Technology and Sciences (ANITS), Visakhapatnam, India**, and an **Associate Microsoft Learn Student Ambassador**.
 
-> **Hi, I'm Panangipalli Shanmukha GuruDath 👋**  
-> 🌐 **Associate Microsoft Student Ambassador** *(from October 2026)*  
-> ⚡ **Full-Stack Developer** — FastAPI/Django • React • SQL • REST APIs • Docker • CI/CD  
-> 🎨 **Frontend Developer** : HTML5, CSS3, KOTLIN, JS
+I turn ideas into practical technological solutions. My interests span **Software Engineering, Artificial Intelligence, Generative AI, problem-solving** and **building impactful developer communities**. Right now I'm strengthening my software engineering foundations, exploring emerging technologies, shipping real-world projects, and helping fellow students discover opportunities in tech.
 
-### 🧭 Architecture of What I Build
+> 💬 *I believe in learning by building, sharing knowledge, and continuously challenging myself to grow beyond my comfort zone.*
 
-```mermaid
-flowchart LR
-    subgraph AMB ["🌐 Microsoft Student Ambassador (Oct 2026+)"]
-        direction TB
-        M1["Community Workshops"]
-        M2["Cloud & AI Enablement"]
-        M3["Open-Source Roadmaps"]
-    end
+**🎯 Current focus:** 💻 Full-Stack Development · 🤖 AI & Generative AI · 🧠 Data Structures & Algorithms · 🔐 Cybersecurity & Linux · ☁️ Cloud & Microsoft Azure · 🌍 Developer Communities · 🚀 Hackathons & Innovation
 
-    subgraph STACK ["⚡ Full-Stack & DevOps Pipeline"]
-        direction TB
-        F1["Frontend: React • HTML5 • CSS3 • JS • Kotlin"]
-        B1["Backend: FastAPI • Django • REST APIs • SQL"]
-        D1["Quality & Ops: pytest • Docker • GitHub Actions CI/CD"]
-        F1 <--> B1 <--> D1
-    end
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
 
-    subgraph NEXT ["🌱 Deep-Dive Exploration"]
-        direction TB
-        S1["Distributed Caching"]
-        S2["Asynchronous Systems"]
-        S3["System Design & Cybersecurity"]
-    end
+<div align="center"><img src="assets/h-stack.svg" width="100%" alt="Tech Stack" /></div>
 
-    AMB ==> STACK ==> NEXT
+<div align="center"><img src="assets/skills.svg" width="100%" alt="Skills: Python, C, C++, Java, JavaScript, HTML5, CSS3, Tailwind CSS, React, Node.js, Express.js, Git, GitHub, VS Code, Figma, Android Studio, Firebase, SQL, Generative AI, Gemini, Copilot, Azure, LLMs, Prompt Engineering, Linux, Cybersecurity" /></div>
+
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+
+<div align="center"><img src="assets/h-projects.svg" width="100%" alt="Featured Projects" /></div>
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/p-shieldframe.svg" width="100%" alt="ShieldFrame – Your Face. Your Identity. Your Control." /></td>
+    <td width="50%"><img src="assets/p-guardian.svg" width="100%" alt="Guardian Stack – AI-Powered Life Insurance Advisory Platform" /></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/p-solvofin.svg" width="100%" alt="Solvofin – AI-Powered Urban Intelligence Platform" /></td>
+    <td width="50%"><img src="assets/p-defencelink.svg" width="100%" alt="DefenceLink – Secure Communication Prototype" /></td>
+  </tr>
+</table>
+
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+
+<div align="center"><img src="assets/h-experience.svg" width="100%" alt="Experience and Leadership" /></div>
+
+### 🪟 Microsoft Learn Student Ambassador (Associate)
+- Part of Microsoft's global student technology community
+- Exploring Microsoft technologies and sharing technical knowledge with fellow students
+- Organizing and participating in student-focused technical learning initiatives
+- Promoting AI, GitHub, Copilot, Microsoft Learn and developer tools
+
+### 🔷 Microsoft Technologies Circle – ANITS
+- Building a technology-driven student learning community
+- Encouraging students to explore Microsoft technologies, AI, GitHub and developer tools
+- Conducting technical learning and awareness initiatives
+
+### 🎤 Community Building & Public Speaking
+- **20+** speaking and community-learning events
+- Hosted a Microsoft technology learning session with **134 attendees**
+- Passionate about mentoring, student engagement and knowledge sharing
+
+### 💼 Ex-Intern @ 1M1B
+- Internship experience through the 1M1B ecosystem, with practical exposure to technology, innovation and professional learning
+
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+
+<div align="center"><img src="assets/h-achievements.svg" width="100%" alt="Achievements and Certifications" /></div>
+
+<div align="center"><img src="assets/certs.svg" width="100%" alt="Certifications and badges" /></div>
+
+<div align="center">
+
+| 🎓 B.Tech 1st-Year CGPA | 📘 Intermediate (MPC) | 🏫 SSC |
+|:-:|:-:|:-:|
+| **9.2** | **96.4%** | **96.5%** |
+
+</div>
+
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+
+<div align="center"><img src="assets/h-learning.svg" width="100%" alt="Currently Learning" /></div>
+
+<div align="center">
+
+| 🧭 Area | 🎯 Current Focus |
+|:--|:--|
+| **Programming** | Java · Python · C++ |
+| **DSA** | Problem-solving & LeetCode |
+| **Software Engineering** | Full-Stack Development |
+| **Artificial Intelligence** | Generative AI & LLMs |
+| **Cloud** | Microsoft Azure |
+| **Cybersecurity** | Linux & Ethical Hacking Fundamentals |
+| **Dev Tools** | Git · GitHub · VS Code |
+
+</div>
+
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+
+<div align="center"><img src="assets/h-github.svg" width="100%" alt="GitHub in 3D" /></div>
+
+<div align="center">
+
+<!-- Real 3D contribution city: generated daily by .github/workflows/profile-3d.yml.
+     Until the first run it shows an animated placeholder city. -->
+<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution city" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=SHANMUKHAGURUDATH&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=FF6F00&currStreakLabel=36BCF7" alt="GitHub streak" />
+
+</div>
+
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+
+<div align="center"><img src="assets/h-vision.svg" width="100%" alt="My Vision" /></div>
+
+My long-term goal is to become a highly skilled **Software Engineer and Technology Innovator**.
+
+- 🏗️ Building industry-level software engineering skills
+- 🤖 Developing impactful AI-powered applications
+- 🌐 Contributing to meaningful open-source projects
+- 🏆 Participating in national and international hackathons
+- 🏢 Securing opportunities at leading technology companies
+- 👑 Becoming a better technical leader and community builder
+
+> *Consistency, curiosity, and the willingness to build are the foundations of long-term success.*
+
+**🌟 Beyond coding:** 🎤 public speaking · 🌍 building student tech communities · 🤝 networking · 🚀 hackathons · 📖 exploring new tech · 💡 turning ideas into projects
+
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+
+<div align="center"><img src="assets/h-connect.svg" width="100%" alt="Let's Connect" /></div>
+
+<div align="center">
+
+I'm always happy to connect with developers, innovators, students, mentors and technology enthusiasts.
+
+<a href="https://github.com/SHANMUKHAGURUDATH"><img src="https://img.shields.io/badge/GitHub-SHANMUKHAGURUDATH-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/panangipalli-shanmukha-gurudath-939b20364/"><img src="https://img.shields.io/badge/LinkedIn-Shanmukha_GuruDath-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+
+<br/><br/>
+
+<img src="assets/footer.svg" width="100%" alt="Learning every day. Building for tomorrow. Growing with purpose." />
+
+⭐ *If you find my work interesting, consider exploring my repositories!*
+
+</div>
