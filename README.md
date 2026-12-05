@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Animated 3D-Gradient Hero Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:040812,30:003366,65:0078d4,100:00e5ff&height=230&section=header&text=Panangipalli%20Shanmukha%20GuruDath&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Associate%20Microsoft%20Student%20Ambassador%20(From%20October%202026)&descAlignY=58&descSize=17" width="100%" />
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:040812,30:003366,65:0078d4,100:00e5ff&height=230&section=header&text=Panangipalli%20Shanmukha%20GuruDath&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Associate%20Microsoft%20Student%20Ambassador%20(From%20October%202026)&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving&color=0:040812,30:003366,65:0078d4,100:00e5ff&height=230&section=header&text=Panangipalli%20Shanmukha%20GuruDath&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Associate%20Microsoft%20Student%20Ambassador%20(From%20October%202026)&descAlignY=58&descSize=17)" width="100%" />
 
 <!-- Live Animated Terminal Typing Effect -->
-<a href="https://github.com/SHANMUKHAGURUDATH">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=900&color=00E5FF&center=true&vCenter=true&width=860&lines=%F0%9F%8C%90+Associate+Microsoft+Student+Ambassador+(From+October+2026);%E2%9A%A1+Full-Stack+Developer+%E2%80%94+FastAPI%2FDjango+%E2%80%A2+React+%E2%80%A2+SQL+%E2%80%A2+REST+APIs+%E2%80%A2+Docker;%F0%9F%8E%A8+Frontend+Developer+%3A+HTML5%2C+CSS3%2C+KOTLIN%2C+JS;%F0%9F%9B%A1%EF%B8%8F+Cybersecurity+Roadmap+Architect+%26+System+Design+Explorer" alt="Typing SVG" />
+<a href="[https://github.com/SHANMUKHAGURUDATH](https://github.com/SHANMUKHAGURUDATH)">
+  <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=900&color=00E5FF&center=true&vCenter=true&width=860&lines=%F0%9F%8C%90+Associate+Microsoft+Student+Ambassador+(From+October+2026);%E2%9A%A1+Full-Stack+Developer+%E2%80%94+FastAPI%2FDjango+%E2%80%A2+React+%E2%80%A2+SQL+%E2%80%A2+REST+APIs+%E2%80%A2+Docker;%F0%9F%8E%A8+Frontend+Developer+%3A+HTML5%2C+CSS3%2C+KOTLIN%2C+JS;%F0%9F%9B%A1%EF%B8%8F+Cybersecurity+Roadmap+Architect+%26+System+Design+Explorer](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=900&color=00E5FF&center=true&vCenter=true&width=860&lines=%F0%9F%8C%90+Associate+Microsoft+Student+Ambassador+(From+October+2026);%E2%9A%A1+Full-Stack+Developer+%E2%80%94+FastAPI%2FDjango+%E2%80%A2+React+%E2%80%A2+SQL+%E2%80%A2+REST+APIs+%E2%80%A2+Docker;%F0%9F%8E%A8+Frontend+Developer+%3A+HTML5%2C+CSS3%2C+KOTLIN%2C+JS;%F0%9F%9B%A1%EF%B8%8F+Cybersecurity+Roadmap+Architect+%26+System+Design+Explorer)" alt="Typing SVG" />
 </a>
 
 <br>
@@ -19,7 +19,7 @@
 </div>
 
 <!-- Animated Neon Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="[https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)" width="100%">
 
 ## 👋 Hi, I'm Panangipalli Shanmukha GuruDath
 
@@ -27,7 +27,6 @@
 > ⚡ **Full-Stack Developer** — FastAPI/Django • React • SQL • REST APIs • Docker • CI/CD  
 > 🎨 **Frontend Developer** : HTML5, CSS3, KOTLIN, JS
 
-```yaml
 ### 🧑‍💻 Developer Identity & Leadership
 
 | 🪪 Identity | 🌐 Ambassador Credential |
