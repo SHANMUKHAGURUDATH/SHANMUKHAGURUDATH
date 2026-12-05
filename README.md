@@ -28,13 +28,52 @@
 > 🎨 **Frontend Developer** : HTML5, CSS3, KOTLIN, JS
 
 ```yaml
-developer:
-  name: "Panangipalli Shanmukha GuruDath"
-  ambassador_role: "Associate Microsoft Student Ambassador (From October 2026)"
-  focus:
-    - "Full-Stack Web Engineering (FastAPI, Django, React, SQL, REST APIs)"
-    - "Testing & Automation (pytest, Docker, GitHub Actions CI/CD)"
-    - "Exploring: Caching, Async Architecture & System Design Basics"
-  contact:
-    linkedin: "[linkedin.com/in/panangipalli-shanmukha-gurudath-298427319](https://linkedin.com/in/panangipalli-shanmukha-gurudath-298427319)"
-    email: "gurudath2007@gmail.com"
+### 🧑‍💻 Developer Identity & Leadership
+
+| 🪪 Identity | 🌐 Ambassador Credential |
+| :--- | :--- |
+| **Panangipalli Shanmukha GuruDath** | **Associate Microsoft Student Ambassador** *(From October 2026)* |
+
+<br>
+
+### ⚡ Core Engineering Focus (Separate Pillars)
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+#### 🚀 Full-Stack Web Engineering
+- **Backend:** `FastAPI` • `Django`
+- **Frontend:** `React` • `REST APIs`
+- **Database:** `SQL`
+
+</td>
+<td width="33%" valign="top">
+
+#### 🧪 Testing & Automation
+- **Test Suites:** `pytest`
+- **Containers:** `Docker`
+- **Pipelines:** `GitHub Actions CI/CD`
+
+</td>
+<td width="33%" valign="top">
+
+#### 🌱 Deep-Dive Exploration
+- **Performance:** `Caching`
+- **Concurrency:** `Async Architecture`
+- **Scale:** `System Design Basics`
+
+</td>
+</tr>
+</table>
+
+<br>
+
+### 📬 Direct Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-panangipalli--shanmukha--gurudath-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/panangipalli-shanmukha-gurudath-298427319)
+[![Email](https://img.shields.io/badge/Gmail-gurudath2007%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gurudath2007@gmail.com)
+
+</div>
