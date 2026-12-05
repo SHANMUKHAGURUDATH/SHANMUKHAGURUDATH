@@ -1,24 +1,27 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,35:0f172a,70:0284c7,100:38bdf8&height=180&section=header&text=Panangipalli%20Shanmukha%20GuruDath&fontSize=32&fontColor=f8fafc&animation=fadeIn&fontAlignY=42&desc=Associate%20Microsoft%20Student%20Ambassador%20(From%20October%202026)&descAlignY=68&descSize=16" width="100%" alt="Header Banner" />
+<!-- Animated 3D-Gradient Cyber Wave Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:0f172a,65:0078d4,100:00e5ff&height=230&section=header&text=Panangipalli%20Shanmukha%20GuruDath&fontSize=34&fontColor=f8fafc&animation=fadeIn&fontAlignY=35&desc=Associate%20Microsoft%20Student%20Ambassador%20(From%20October%202026)&descAlignY=58&descSize=16" width="100%" alt="Header Banner" />
 
-<br>
-
+<!-- Live Animated Terminal Typing Effect -->
 <a href="https://github.com/SHANMUKHAGURUDATH">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=880&lines=Associate+Microsoft+Student+Ambassador+(From+October+2026);Full-Stack+Developer+%7C+FastAPI+%E2%80%A2+Django+%E2%80%A2+React+%E2%80%A2+SQL+%E2%80%A2+Docker;Frontend+Developer+%7C+HTML5+%E2%80%A2+CSS3+%E2%80%A2+Kotlin+%E2%80%A2+JavaScript;Cybersecurity+Roadmap+Architect+%26+System+Design+Explorer" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=880&lines=Associate+Microsoft+Student+Ambassador+(From+October+2026);Full-Stack+Developer+%7C+FastAPI+%E2%80%A2+Django+%E2%80%A2+React+%E2%80%A2+SQL+%E2%80%A2+Docker;Frontend+Developer+%7C+HTML5+%E2%80%A2+CSS3+%E2%80%A2+Kotlin+%E2%80%A2+JavaScript;Cybersecurity+Roadmap+Architect+%26+System+Design+Explorer;Automating+Workflows+%E2%80%A2+Writing+Clean+Tested+Code+(pytest+%2B+CI)" alt="Typing Animation" />
 </a>
 
 <br><br>
 
+<!-- 3D-Styled Credentials & Social Badges -->
 [![Associate Microsoft Student Ambassador](https://img.shields.io/badge/Microsoft_Student_Ambassador-Associate_%7C_From_Oct_2026-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://www.linkedin.com/in/shanmukha-gurudath-panangipalli-939b20364?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
 [![Full-Stack Developer](https://img.shields.io/badge/Full--Stack-FastAPI_%7C_Django_%7C_React-0F172A?style=for-the-badge&logo=fastapi&logoColor=38BDF8)](#)
+[![Cybersecurity](https://img.shields.io/badge/Security-Zero_to_Expert_Roadmap-00C853?style=for-the-badge&logo=hackthebox&logoColor=white)](https://github.com/SHANMUKHAGURUDATH/complete-cyber-security-by-panangipalli-shanmukha-gurudath)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shanmukha-gurudath-panangipalli-939b20364?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
 [![Gmail](https://img.shields.io/badge/Gmail-gurudath2007%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gurudath2007@gmail.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=SHANMUKHAGURUDATH&label=VIEWS&color=0284c7&style=for-the-badge)](https://github.com/SHANMUKHAGURUDATH)
 
 </div>
 
----
+<!-- Animated Neon Cyber Divider -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## ⚡ Engineering Identity & Leadership
 
