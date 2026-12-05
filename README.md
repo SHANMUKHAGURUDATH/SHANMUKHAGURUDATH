@@ -39,11 +39,3 @@
 [![Email](https://img.shields.io/badge/Gmail-gurudath2007%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gurudath2007@gmail.com)
 
 </div>
-### 📬 Direct Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-panangipalli--shanmukha--gurudath-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/panangipalli-shanmukha-gurudath-298427319)
-[![Email](https://img.shields.io/badge/Gmail-gurudath2007%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gurudath2007@gmail.com)
-
-</div>
